@@ -1,0 +1,14 @@
+---
+layout: base.liquid
+---
+
+<article>
+    <h3 class="title">
+        {{ title }}
+    </h3>
+    <p class="subtitle">
+        {{ page.date  | date: '%b %d, %Y', 'UCT' }}
+    </p>
+    <hr>
+    {{ content }}
+</article>

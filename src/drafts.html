@@ -1,0 +1,18 @@
+---
+title: List of draft posts
+layout: base.liquid
+---
+
+<h1 class="title">
+  {{ title }}
+</h1>
+<p>
+  If you've found your way here, you're probably pretty cool!
+  <br>
+  Here's what we're working on right now:
+</p>
+<ul>
+  {% for draft in collections.draft | reverse %}
+  <li><a href="{{ draft.url }}">{{ draft.data.title }}</a> | {{ draft.data.date | date: '%b %d, %Y', 'UCT' }}</li>
+  {% endfor %}
+</ul>

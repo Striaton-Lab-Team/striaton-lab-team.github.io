@@ -13,7 +13,7 @@ small {font-size: 0.800rem; /* 12.8px */ }
 @font-face {
   font-family: "Maple";
   font-style: normal;
-  src: url(/fonts/MapleMono-NF-CN-Regular.ttf);
+  src: url(/fonts/MapleMono-Regular.ttf.woff2);
 }
 @font-face {
   font-family: "Cozette";
@@ -22,13 +22,13 @@ small {font-size: 0.800rem; /* 12.8px */ }
 }
 @font-face{
   font-family:"IBM VGA";
-  src:url(/fonts/WebPlus_IBM_VGA_8x16-2x.woff) format("woff");
-  src:url(/fonts/Px437_IBM_VGA_8x16.ttf) format("truetype");
+  src:url(/fonts/Px437_IBM_VGA_8x16.ttf);
   font-weight:400
 }
 @font-face {
-  font-family: "OpenDyslexic3";
-  font-style: normal;
-  src: url(/fonts/OpenDyslexic3-Regular.ttf);
-  font-weight: normal;
+	font-family: "OpenDyslexic3";
+	font-style: normal;
+	font-weight: 400;
+	font-stretch: 100%;
+	src: local("OpenDyslexic3 Regular"), local("OpenDyslexicThree-Regular"), url(/fonts/opendyslexic3.woff2) format("woff2");
 }
