@@ -6,6 +6,7 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("./src/js");
     eleventyConfig.addPassthroughCopy("./src/img");
     eleventyConfig.addPassthroughCopy("./src/fonts");
+    eleventyConfig.addPassthroughCopy({ './src/robots.txt': '/robots.txt' });
 
     eleventyConfig.addTransform("drafts", async function (content, outputPath) {
 		const theContent = content;
